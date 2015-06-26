@@ -1,6 +1,6 @@
 # Linux hints
 
-## Sublime cursor
+## Sublime cursor movement on alt + home row
 
 ```javascript
 [
